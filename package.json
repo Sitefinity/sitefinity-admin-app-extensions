@@ -36,7 +36,7 @@
         "css-loader": "5.2.7",
         "eslint": "10.1.0",
         "globals": "15.15.0",
-        "postcss": "8.5.3",
+        "postcss": "8.5.34",
         "postcss-loader": "7.0.2",
         "rxjs": "7.8.2",
         "style-loader": "4.0.0",
@@ -45,11 +45,18 @@
         "typescript": "5.9.3",
         "typescript-eslint": "8.57.2",
         "webpack": "5.105.4",
-        "zone.js": "0.15.0"
+        "zone.js": "0.15.0",
+        "enhanced-resolve": "5.24.5"
     },
     "overrides": {
         "@angular-devkit/build-angular": {
             "@angular/localize": "$@angular/localize"
-        }
+        },
+        "ws": "8.21.3",
+        "rollup": "4.62.4",
+        "regjsparser": "0.13.2",
+        "lru-cache@10": "10.4.3",
+        "lru-cache@11": "11.5.4",
+        "webpack-sources": "3.5.1"
     }
 }
